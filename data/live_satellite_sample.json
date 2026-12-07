@@ -10,12 +10,12 @@
     "2026-11-23",
     "2026-12-07"
   ],
-  "refreshed_at": "2026-12-07T05:20:47.721760Z",
+  "refreshed_at": "2026-12-07T17:56:42.562999Z",
   "grid_shape": [
     224,
     189
   ],
-  "mean_aerosol_index": NaN,
-  "min_aerosol_index": NaN,
-  "max_aerosol_index": NaN
+  "mean_aerosol_index": 0.12386751919984818,
+  "min_aerosol_index": -2.1954123973846436,
+  "max_aerosol_index": 0.6123813986778259
 }

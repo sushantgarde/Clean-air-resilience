@@ -7,15 +7,15 @@
     31.5
   ],
   "time_interval": [
-    "2026-12-06",
-    "2026-12-20"
+    "2026-12-07",
+    "2026-12-21"
   ],
-  "refreshed_at": "2026-12-20T20:56:30.023527Z",
+  "refreshed_at": "2026-12-21T03:15:22.798636Z",
   "grid_shape": [
     224,
     189
   ],
-  "mean_aerosol_index": 0.009772202000021935,
-  "min_aerosol_index": -0.849429190158844,
-  "max_aerosol_index": 0.8091021776199341
+  "mean_aerosol_index": NaN,
+  "min_aerosol_index": NaN,
+  "max_aerosol_index": NaN
 }
